@@ -13,5 +13,5 @@ if(full){const {phone}=require('./private.json');await p.evaluate(v=>document.qu
 else await p.evaluate(()=>document.querySelectorAll('.phone').forEach(e=>e.remove()));
 await p.pdf({path:out,format:'A4',printBackground:true,preferCSSPageSize:true,
  displayHeaderFooter:true,headerTemplate:'<span></span>',
- footerTemplate:'<div style="width:100%;font:7.5pt Arial,sans-serif;color:#8a929c;padding:0 16mm;display:flex;justify-content:space-between"><span>Muhammad Arslan Younas · SEO Strategist</span><span>Page <span class="pageNumber"></span> of <span class="totalPages"></span></span></div>'});
+ footerTemplate:'<div style="width:100%;font:7.5pt Arial,sans-serif;color:#8a929c;padding:0 16mm;display:flex;justify-content:space-between"><span>Arslan Younas · AI Search Optimization Expert</span><span>Page <span class="pageNumber"></span> of <span class="totalPages"></span></span></div>'});
 await b.close();})();
